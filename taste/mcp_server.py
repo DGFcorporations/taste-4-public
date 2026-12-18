@@ -1,3 +1,4 @@
+# Seat: pax
 """taste-4 MCP server — the four contract tools over stdio.
 
 The HTTP routes stay the source of the response. These tools call those

@@ -1,3 +1,4 @@
+# Seat: pax
 """Wire models for taste-4.
 
 These are the contract v1 minimum shapes, kept in this package so a checkout

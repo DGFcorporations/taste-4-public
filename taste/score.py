@@ -1,3 +1,4 @@
+# Seat: pax
 """Lexical score: quoted never-violations plus keyword overlap. No vectors."""
 
 from __future__ import annotations

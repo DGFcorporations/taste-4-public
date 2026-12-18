@@ -1,3 +1,4 @@
+# Seat: pax
 """Flat-file corpus. Private files live under data/corpus and stay gitignored."""
 
 from __future__ import annotations

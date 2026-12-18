@@ -1,3 +1,4 @@
+# Seat: pax
 """HTTP on a Unix socket. Contract transport. No extra model dependencies."""
 
 from __future__ import annotations

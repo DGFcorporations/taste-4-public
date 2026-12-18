@@ -1,3 +1,4 @@
+# Seat: pax
 """Contract v1 surface for taste-4. create_app() takes no required arguments."""
 
 import hashlib
